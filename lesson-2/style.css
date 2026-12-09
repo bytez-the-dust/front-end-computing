@@ -1,0 +1,28 @@
+body {
+    background-color: #181818;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+h1 {
+    color: #f9c043;
+    background-color: #080808;
+    text-align:center;
+}
+
+.card {
+    background-color:white;
+    width: 300px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+a {
+    color: blue;
+}
+
+a:hover {
+    color: crimson;
+}
